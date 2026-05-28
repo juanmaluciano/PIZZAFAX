@@ -1,0 +1,6 @@
+{
+  "name": "Pizza Fax",
+  "description": "Landing page de derivación estratégica y menú digital para Pizza Fax. Diseño premium, minimalista y mobile-first.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

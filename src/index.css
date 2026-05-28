@@ -1,0 +1,22 @@
+@import "tailwindcss";
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=Inter:wght@300;400;500;600;700&display=swap');
+
+@theme {
+  --font-sans: "Inter", system-ui, sans-serif;
+  --font-serif: "Playfair Display", Georgia, serif;
+  --font-display: "Montserrat", system-ui, sans-serif;
+  
+  --color-pizza-red: #E23624;
+  --color-pizza-orange: #F37D1A;
+  --color-pizza-black: #0E0E0E;
+  --color-pizza-cream: #FBF9F6;
+  --color-pizza-darkgreen: #112F24;
+}
+
+html, body {
+  font-family: var(--font-sans);
+  background-color: var(--color-pizza-cream);
+  color: #1A1A1A;
+  scroll-behavior: smooth;
+}
+
