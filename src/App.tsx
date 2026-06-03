@@ -150,7 +150,7 @@ export const CONFIG_NEGOCIO = {
       descripcion: "Salsa de tomate casera natural, doble muzzarella cremosa premium, aceitunas verdes sazonadas y lluvia de orégano silvestre fresco.",
       precio: "8.900",
       etiquetas: ["Favorito"],
-      imagenUrl: "https://images.unsplash.com/photo-1574071318508-1cdbab80d002?q=80&w=500&auto=format&fit=crop"
+      imagenUrl: "/muzzarella_portena.png"
     },
     {
       id: "pizza-fugazzeta",
@@ -159,7 +159,7 @@ export const CONFIG_NEGOCIO = {
       descripcion: "Cebollas blancas dulces caramelizadas al horno de piedra, muzzarella hilada abundante, parmesano gratinado y oliva extra virgen.",
       precio: "9.800",
       etiquetas: ["Más Vendida"],
-      imagenUrl: "https://images.unsplash.com/photo-1593560708920-61dd98c46a4e?q=80&w=500&auto=format&fit=crop"
+      imagenUrl: "/fugazzeta_portena.png"
     },
     {
       id: "pizza-napolitana",
@@ -168,7 +168,7 @@ export const CONFIG_NEGOCIO = {
       descripcion: "Salsa marinara natural, muzzarella fundida, rodajas finas de tomate kumato dulce, perfume de ajo confitado macerado en oliva y hojas frescas de albahaca.",
       precio: "9.500",
       etiquetas: ["Clásica"],
-      imagenUrl: "https://images.unsplash.com/photo-1594009244513-2399a476ab5b?q=80&w=500&auto=format&fit=crop"
+      imagenUrl: "/napolitana_portena.png"
     },
     {
       id: "pizza-provolone",
@@ -177,7 +177,7 @@ export const CONFIG_NEGOCIO = {
       descripcion: "Base cremosa de muzzarella, generosa provola asada con costra crocante, chimichurri criollo ahumado artesanal y tiras florales de morrón asado.",
       precio: "11.200",
       etiquetas: ["Sabor Intenso", "Recomendado"],
-      imagenUrl: "https://images.unsplash.com/photo-1513104890138-7c749659a591?q=80&w=500&auto=format&fit=crop"
+      imagenUrl: "/muzzarella_portena.png"
     },
     {
       id: "pizza-rucula",
@@ -195,7 +195,7 @@ export const CONFIG_NEGOCIO = {
       descripcion: "Combinación de muzzarella, roquefort neuquino especiado, provolone dorado de Tandil y parmesano rallado en el momento. Decorado con nueces pecan tostadas finas.",
       precio: "11.800",
       etiquetas: ["Intenso"],
-      imagenUrl: "https://images.unsplash.com/photo-1573821663912-569905455b1c?q=80&w=500&auto=format&fit=crop"
+      imagenUrl: "/muzzarella_portena.png"
     },
     {
       id: "empanada-carne",
@@ -231,7 +231,7 @@ export const CONFIG_NEGOCIO = {
       descripcion: "Bebida Cola, Lima Limón o tónica de marca líder súper helada, ideal para balancear sabores del horno.",
       precio: "2.400",
       etiquetas: ["Para Compartir"],
-      imagenUrl: "https://images.unsplash.com/photo-1622483767028-3f66f32aef97?q=80&w=500&auto=format&fit=crop"
+      imagenUrl: "/gaseosa_1_5l_botella.png"
     },
     {
       id: "cerveza-patagonia",
@@ -240,7 +240,7 @@ export const CONFIG_NEGOCIO = {
       descripcion: "Lata fría de cerveza roja Premium malteada con reflejos de caramelo quemado, balanceada para acompañar embutidos y quesos.",
       precio: "2.200",
       etiquetas: ["Para Adultos 🔞"],
-      imagenUrl: "https://images.unsplash.com/photo-1568901346375-23c9450c58cd?q=80&w=500&auto=format&fit=crop"
+      imagenUrl: "/cerveza_amber_copa.png"
     },
     {
       id: "agua-mineral",
@@ -249,7 +249,7 @@ export const CONFIG_NEGOCIO = {
       descripcion: "Mineralizada y pura desde origen, con gas burbujeante ligero o natural sin gas para refrescar suavemente.",
       precio: "1.500",
       etiquetas: [],
-      imagenUrl: "https://images.unsplash.com/photo-1608885898957-a599fb15ec35?q=80&w=500&auto=format&fit=crop"
+      imagenUrl: "/agua_mineral_botella.png"
     }
   ]
 };
